@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.python-version
+.venv/
+venv/
+ENV/
+.env
+.env.*
+
+# Data artifacts (do not push heavy/local data)
+backend/data/
+!backend/data/.gitkeep
+
+# Common large files
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.onnx
+*.index
+*.bin
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.sqlite
+*.db
+*.log
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Build outputs
+build/
+dist/
+*.log
+
+# IDE / tooling
+.vscode/
+.idea/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+coverage/
+.DS_Store
+Thumbs.db
+
+# Cache
+cache/
+*.cache/
+
+# OS
+Icon\r
